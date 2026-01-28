@@ -1,0 +1,81 @@
+*{
+    margin: 0;
+    padding: o;
+}
+ul{
+    height: 100px;
+    display: flex;
+    justify-content: center;
+    list-style: none;
+    gap: 30px;
+   position: relative;
+   top: -15px;
+}
+nav{
+    background-color: rgb(44, 38, 38);
+    color: white;
+    font-family: Arial, Helvetica, sans-serif;
+    height: 70px;
+}
+
+button{
+    position: absolute;
+    right: 90px;
+    padding: 10px 30px;
+    background-color: rgb(56, 192, 229);
+    font-weight: bold;
+    color: white;
+    top: -10px;
+    border-radius: 30px;
+}
+h1{
+    position: relative;
+    left: 60px;
+    top: 10px;
+}
+body{
+    background-color: rgb(229, 237, 252);
+}
+.list{
+    display: flex;
+    list-style: none;
+    color: white;
+    position: relative;
+    top: 25px;
+    justify-content: left;
+    position: relative;
+    left:49px ;
+    gap: 40px;
+
+
+}
+.bot{
+    position: relative;
+    left: 40px;
+}
+.two{
+    justify-content: right;
+    position: relative;
+    right: -400px;
+    font-size: 35px;
+    top: -10px;
+}
+.rule{
+   position: relative;
+   bottom:-15px ;
+   left: 70px;
+   font-size: 35px;
+   
+}
+.ready{
+    position: relative;
+    left: 200px;
+}
+.shot{
+    position: relative;
+    left: 40px;
+    top: -10px;
+}
+
+
+
